@@ -1,0 +1,16 @@
+.nextflow*
+work/
+results*/
+
+data/*.fastq
+data/*.fastq.gz
+data/*.fq
+data/*.fq.gz
+
+*.log
+*.trace
+*.timeline.html
+*.report.html
+*.dag.*
+__pycache__/
+hw_3.pdf

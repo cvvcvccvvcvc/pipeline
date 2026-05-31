@@ -1,0 +1,15 @@
+name: hw3
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - matplotlib
+  - fastqc
+  - trimmomatic
+  - sra-tools
+  - spades
+  - bwa
+  - samtools
+  - bcftools
+  - htslib
