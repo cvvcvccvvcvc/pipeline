@@ -1,0 +1,25 @@
+# Nextflow runtime files
+.nextflow/
+.nextflow*
+work/
+
+# Pipeline outputs
+results/
+results*/
+
+# Local sequencing data
+data/*.fastq
+data/*.fastq.gz
+data/*.fq
+data/*.fq.gz
+
+# Logs and execution reports
+*.log
+*.trace
+*.timeline.html
+*.report.html
+*.dag.*
+
+# Python cache
+__pycache__/
+*.py[cod]
